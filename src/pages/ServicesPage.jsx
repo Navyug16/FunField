@@ -49,9 +49,16 @@ const services = [
     },
 ];
 
+import { Helmet } from 'react-helmet-async';
+
 const ServicesPage = () => {
     return (
         <div className="section-container pt-32">
+            <Helmet>
+                <title>FunField Services | Box Cricket, Pickleball, Tennis & More</title>
+                <meta name="description" content="Explore our range of sports infrastructure services including Box Cricket, Pickleball, Tennis, Basketball, and Football turf installation." />
+                <meta name="keywords" content="box cricket turf, pickleball court construction, basketball court surfacing, football turf, safety netting" />
+            </Helmet>
             <div className="text-center mb-16">
                 <Heading level={1} className="mb-4">Our Services</Heading>
                 <p className="text-xl text-arena-grey-light max-w-2xl mx-auto">

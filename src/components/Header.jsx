@@ -12,6 +12,7 @@ const Header = () => {
                 <div className="hidden md:flex space-x-8 font-medium">
                     <NavLink to="/about" className={({ isActive }) => `nav-link ${isActive ? 'text-arena-green' : ''}`}>About</NavLink>
                     <NavLink to="/services" className={({ isActive }) => `nav-link ${isActive ? 'text-arena-green' : ''}`}>Services</NavLink>
+                    <NavLink to="/blog" className={({ isActive }) => `nav-link ${isActive ? 'text-arena-green' : ''}`}>Blog</NavLink>
                     <NavLink to="/specifications" className={({ isActive }) => `nav-link ${isActive ? 'text-arena-green' : ''}`}>Specifications</NavLink>
                 </div>
                 <Button variant="primary" className="py-2 px-6 text-sm">Site Survey</Button>

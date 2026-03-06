@@ -9,6 +9,9 @@ import Specifications from './pages/Specifications';
 import ServicesPage from './pages/ServicesPage';
 import ServiceDetail from './pages/ServiceDetail';
 
+import Blog from './pages/Blog';
+import BlogPost from './pages/BlogPost';
+
 const App = () => {
     return (
         <Router>
@@ -21,6 +24,8 @@ const App = () => {
                         <Route path="/services" element={<ServicesPage />} />
                         <Route path="/specifications" element={<Specifications />} />
                         <Route path="/services/:slug" element={<ServiceDetail />} />
+                        <Route path="/blog" element={<Blog />} />
+                        <Route path="/blog/:slug" element={<BlogPost />} />
                     </Routes>
                 </main>
                 <Footer />

@@ -1,9 +1,16 @@
 import React from 'react';
 import Heading from '../components/ui/Heading';
 
+import { Helmet } from 'react-helmet-async';
+
 const About = () => {
     return (
         <div className="section-container pt-32">
+            <Helmet>
+                <title>About FunField | Expert Sports Infrastructure Engineers</title>
+                <meta name="description" content="Learn about FunField's mission to provide professional-grade sports facilities including box cricket, pickleball, and synthetic turf." />
+                <meta name="keywords" content="sports infrastructure mission, about funfield, sports arena engineers" />
+            </Helmet>
             <Heading level={1} className="mb-8">About Funfield</Heading>
             <p className="text-xl text-arena-grey-light mb-12 max-w-3xl">
                 Funfield is a leading provider of engineered sports infrastructure, specializing in high-performance box cricket and pickleball court installations.
