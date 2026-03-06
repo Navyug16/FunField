@@ -10,7 +10,7 @@ const advantages = [
 
 const Advantage = () => {
     return (
-        <section id="advantage" className="bg-arena-navy py-24 text-white overflow-hidden">
+        <section id="advantage" className="bg-arena-navy pt-24 pb-0 text-white overflow-hidden">
             <div className="section-container">
                 <div className="flex flex-col lg:flex-row gap-16 items-center">
                     <div className="lg:w-1/2">

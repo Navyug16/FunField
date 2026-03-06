@@ -5,7 +5,7 @@ import { motion } from 'framer-motion';
 const WhatsAppSticky = () => {
     return (
         <motion.a
-            href="https://wa.me/yournumber"
+            href="https://wa.me/917016055780"
             initial={{ scale: 0, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             whileHover={{ scale: 1.1 }}

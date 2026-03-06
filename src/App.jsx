@@ -11,6 +11,9 @@ import ServiceDetail from './pages/ServiceDetail';
 
 import Blog from './pages/Blog';
 import BlogPost from './pages/BlogPost';
+import PrivacyPolicy from './pages/PrivacyPolicy';
+import TermsOfService from './pages/TermsOfService';
+import Contact from './pages/Contact';
 
 const App = () => {
     return (
@@ -26,6 +29,9 @@ const App = () => {
                         <Route path="/services/:slug" element={<ServiceDetail />} />
                         <Route path="/blog" element={<Blog />} />
                         <Route path="/blog/:slug" element={<BlogPost />} />
+                        <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+                        <Route path="/terms-of-service" element={<TermsOfService />} />
+                        <Route path="/contact" element={<Contact />} />
                     </Routes>
                 </main>
                 <Footer />
