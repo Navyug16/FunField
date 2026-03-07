@@ -12,26 +12,26 @@ const LatestBlogs = () => {
         .slice(0, 3);
 
     return (
-        <section className="bg-[#0A0F1A] py-24 border-t border-white/5 relative overflow-hidden">
+        <section className="bg-white py-16 border-t border-arena-navy/5 relative overflow-hidden">
             <div className="section-container relative z-10">
-                <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-8 text-white">
+                <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-8 text-arena-navy">
                     <div>
                         <p className="text-arena-green font-bold uppercase tracking-[0.3em] text-xs mb-4">The Arena Feed</p>
-                        <Heading level={2} light className="text-4xl md:text-5xl font-black uppercase tracking-tighter">
+                        <Heading level={2} className="text-4xl md:text-5xl font-black uppercase tracking-tighter">
                             Latest from <br />
                             <span className="text-arena-green">Funfield Insight</span>
                         </Heading>
                     </div>
                     <Link
                         to="/blog"
-                        className="group flex items-center gap-3 bg-white/5 border border-white/10 px-6 py-3 rounded-full hover:bg-arena-green hover:border-arena-green transition-all duration-300"
+                        className="group flex items-center gap-3 bg-arena-navy/5 border border-arena-navy/10 px-6 py-3 rounded-full hover:bg-arena-green hover:border-arena-green transition-all duration-300"
                     >
-                        <span className="text-sm font-bold uppercase tracking-widest text-white/70 group-hover:text-white">View All Insights</span>
+                        <span className="text-sm font-bold uppercase tracking-widest text-arena-navy/70 group-hover:text-white">View All Insights</span>
                         <ArrowRight className="w-4 h-4 text-arena-green group-hover:text-white group-hover:translate-x-1 transition-all" />
                     </Link>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 text-white">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 text-arena-navy">
                     {recentPosts.map((post, idx) => (
                         <motion.article
                             key={post.id}
@@ -39,7 +39,7 @@ const LatestBlogs = () => {
                             whileInView={{ opacity: 1, y: 0 }}
                             transition={{ delay: idx * 0.1 }}
                             viewport={{ once: true }}
-                            className="bg-white/5 border border-white/10 rounded-3xl overflow-hidden group hover:border-arena-green/30 transition-all duration-500 shadow-2xl shadow-black/40"
+                            className="bg-white border border-arena-navy/5 rounded-3xl overflow-hidden group hover:border-arena-green/30 transition-all duration-500 shadow-xl shadow-arena-navy/5 flex flex-col"
                         >
                             <Link to={`/blog/${post.slug}`} className="block relative h-64 overflow-hidden">
                                 <img
@@ -51,7 +51,7 @@ const LatestBlogs = () => {
                             </Link>
 
                             <div className="p-8">
-                                <div className="flex items-center gap-6 text-[10px] font-bold uppercase tracking-widest text-white/30 mb-6">
+                                <div className="flex items-center gap-6 text-[10px] font-bold uppercase tracking-widest text-arena-navy/30 mb-6">
                                     <span className="flex items-center gap-2">
                                         <Calendar className="w-3 h-3 text-arena-green" />
                                         {post.date}
@@ -62,11 +62,11 @@ const LatestBlogs = () => {
                                     </span>
                                 </div>
 
-                                <Heading level={4} light className="mb-4 text-xl group-hover:text-arena-green transition-colors leading-tight line-clamp-2">
+                                <Heading level={4} className="mb-4 text-xl group-hover:text-arena-green transition-colors leading-tight line-clamp-2">
                                     <Link to={`/blog/${post.slug}`}>{post.title}</Link>
                                 </Heading>
 
-                                <p className="text-white/50 text-sm mb-8 line-clamp-2 leading-relaxed">
+                                <p className="text-arena-navy/60 text-sm mb-8 line-clamp-2 leading-relaxed">
                                     {post.excerpt}
                                 </p>
 

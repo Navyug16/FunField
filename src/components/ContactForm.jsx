@@ -39,8 +39,11 @@ const ContactForm = () => {
     }
 
     return (
-        <form onSubmit={handleSubmit} className="space-y-6 bg-white/5 backdrop-blur-md p-8 md:p-10 pb-12 rounded-2xl border border-white/10 shadow-2xl">
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <form onSubmit={handleSubmit} className="space-y-6 bg-white/10 backdrop-blur-xl p-8 md:p-10 pb-12 rounded-3xl border border-white/20 shadow-2xl relative overflow-hidden">
+            <div className="absolute -top-24 -right-24 w-48 h-48 bg-arena-green/10 rounded-full blur-3xl"></div>
+            <div className="absolute -bottom-24 -left-24 w-48 h-48 bg-arena-orange/10 rounded-full blur-3xl"></div>
+
+            <div className="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div>
                     <label className="block text-xs font-bold uppercase tracking-widest text-arena-green mb-2 ml-1">Full Name</label>
                     <input

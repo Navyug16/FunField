@@ -26,11 +26,53 @@
 
 @layer components {
     .glass-card {
-        @apply bg-white/80 backdrop-blur-lg border border-white/20 shadow-xl rounded-2xl p-6 transition-all duration-300;
+        @apply bg-white/10 backdrop-blur-xl border border-white/20 shadow-2xl rounded-2xl p-6 transition-all duration-300;
+    }
+
+    .bg-grid {
+        background-color: transparent;
+        background-image: 
+            linear-gradient(to right, rgba(0,0,0,0.05) 1px, transparent 1px),
+            linear-gradient(to bottom, rgba(0,0,0,0.05) 1px, transparent 1px);
+        background-size: 40px 40px;
+    }
+
+    .bg-grid-dark {
+        background-color: transparent;
+        background-image: 
+            linear-gradient(to right, rgba(255,255,255,0.03) 1px, transparent 1px),
+            linear-gradient(to bottom, rgba(255,255,255,0.03) 1px, transparent 1px);
+        background-size: 40px 40px;
     }
 
     .section-container {
-        @apply max-w-7xl mx-auto px-6 py-20;
+        @apply max-w-7xl mx-auto px-6 py-12 md:py-16;
+    }
+
+    .mobile-horizontal-scroll {
+        @apply flex overflow-x-auto snap-x snap-mandatory -mx-6 px-6 scrollbar-hide gap-6;
+    }
+
+    .mobile-horizontal-scroll > * {
+        @apply flex-none w-[85vw] snap-center;
+    }
+
+    @screen md {
+        .mobile-horizontal-scroll {
+            @apply grid flex-none overflow-x-visible snap-none px-0 mx-0 gap-8;
+        }
+
+        .mobile-horizontal-scroll > * {
+            @apply w-full;
+        }
+    }
+
+    .scrollbar-hide::-webkit-scrollbar {
+        display: none;
+    }
+    .scrollbar-hide {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
     }
 
     .nav-link {

@@ -7,6 +7,7 @@ import Process from '../components/Process';
 import LatestBlogs from '../components/LatestBlogs';
 import Heading from '../components/ui/Heading';
 import ContactForm from '../components/ContactForm';
+import Testimonials from '../components/Testimonials';
 
 const Home = () => {
     return (
@@ -17,11 +18,16 @@ const Home = () => {
                 <meta name="keywords" content="sports infrastructure, box cricket construction, pickleball court, synthetic turf, sports arena design" />
             </Helmet>
             <Hero />
-            <Services />
+            <div className="bg-gradient-to-b from-white to-[#F8F9FA]">
+                <Services />
+            </div>
+            <div className="bg-gradient-to-b from-[#F8F9FA] to-[#E9ECEF]">
+                <Testimonials />
+            </div>
             <Advantage />
             <Process />
             <LatestBlogs />
-            <div className="bg-gradient-to-b from-[#0A0F1A] via-arena-navy to-[#0D1321] pt-12 pb-24 relative overflow-hidden">
+            <div className="bg-gradient-to-b from-[#0A0F1A] via-arena-navy to-[#0D1321] py-16 relative overflow-hidden">
                 <div className="section-container grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
                     <div>
                         <div className="inline-block px-4 py-2 bg-arena-green/10 border border-arena-green/20 rounded-full mb-6">

@@ -15,7 +15,7 @@ const services = [
 
 const Services = () => {
     return (
-        <section id="services" className="section-container">
+        <section id="services" className="section-container bg-grid">
             <div className="text-center mb-16">
                 <Heading level={2} className="mb-4">Our Core Offerings</Heading>
                 <div className="w-24 h-1.5 bg-arena-orange mx-auto rounded-full"></div>
