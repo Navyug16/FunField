@@ -29,9 +29,11 @@ const steps = [
 const Process = () => {
     return (
         <section className="bg-[#0A0F1A] py-16 md:py-24 relative overflow-hidden">
-            {/* Background Branding - Adjusted for better visibility */}
-            <div className="absolute top-0 left-0 p-8 md:p-24 md:left-24 opacity-[0.03] select-none pointer-events-none hidden sm:block">
-                <h2 className="text-[12rem] md:text-[22rem] font-black uppercase leading-none text-white tracking-tighter">PROCESS</h2>
+            {/* Background Branding - Centered and scaled to viewport to prevent clipping */}
+            <div className="absolute inset-0 flex items-center justify-center opacity-[0.03] select-none pointer-events-none hidden sm:block">
+                <h2 className="text-[20vw] font-black uppercase leading-none text-white tracking-tighter whitespace-nowrap">
+                    PROCESS
+                </h2>
             </div>
 
             <div className="section-container relative z-10">
@@ -115,10 +117,15 @@ const Process = () => {
                             key={idx}
                             initial={{ opacity: 0, scale: 0.9 }}
                             whileInView={{ opacity: 1, scale: 1 }}
-                            whileHover={{ y: -15, scale: 1.02 }}
-                            transition={{ duration: 0.4 }}
+                            whileHover={{ y: -15, scale: 1.03 }}
+                            transition={{
+                                type: "spring",
+                                stiffness: 300,
+                                damping: 20,
+                                opacity: { duration: 0.4 }
+                            }}
                             viewport={{ once: true }}
-                            className="bg-white/5 border border-white/10 p-10 rounded-[2.5rem] group hover:border-arena-green/50 transition-all duration-500 relative flex flex-col items-start hover:shadow-2xl hover:shadow-arena-green/10"
+                            className="bg-white/[0.03] backdrop-blur-sm border border-white/10 p-10 rounded-[2.5rem] group hover:bg-white/[0.08] hover:border-arena-green/50 transition-colors duration-300 relative flex flex-col items-start hover:shadow-2xl hover:shadow-arena-green/10"
                         >
                             {/* Step Number Decorative */}
                             <div className="absolute top-8 right-10 text-7xl font-black text-white/[0.03] group-hover:text-arena-green/[0.05] transition-colors pointer-events-none">
@@ -132,7 +139,7 @@ const Process = () => {
                             <h4 className="mb-4 text-2xl font-black text-white group-hover:text-arena-green transition-colors uppercase tracking-tight">
                                 {step.title}
                             </h4>
-                            <p className="text-white/40 leading-relaxed text-base group-hover:text-white/60 transition-colors">
+                            <p className="text-white/40 leading-relaxed text-base group-hover:text-white/70 transition-colors">
                                 {step.description}
                             </p>
 
