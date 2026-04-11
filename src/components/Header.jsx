@@ -23,8 +23,6 @@ const Header = () => {
                 </div>
 
                 <div className="flex items-center gap-4">
-                    <Button variant="primary" className="hidden sm:block py-2 px-6 text-sm">Site Survey</Button>
-
                     {/* Mobile Menu Button */}
                     <button
                         className="md:hidden p-2 text-white hover:text-arena-green transition-colors"
@@ -49,10 +47,6 @@ const Header = () => {
                         <NavLink to="/blog" className="hover:text-arena-green transition-colors" onClick={() => setIsMenuOpen(false)}>Blog</NavLink>
                         <NavLink to="/specifications" className="hover:text-arena-green transition-colors" onClick={() => setIsMenuOpen(false)}>Specifications</NavLink>
                         <NavLink to="/contact" className="hover:text-arena-green transition-colors" onClick={() => setIsMenuOpen(false)}>Contact</NavLink>
-                    </div>
-
-                    <div className="mt-auto">
-                        <Button variant="primary" className="w-full py-5 text-lg rounded-2xl" onClick={() => setIsMenuOpen(false)}>Get Site Survey</Button>
                     </div>
                 </div>
             </div>
