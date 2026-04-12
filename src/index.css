@@ -9,9 +9,8 @@
     --color-arena-white: #F8F9FA;
     --color-arena-grey: #333333;
     --color-arena-grey-light: #777777;
-
-    --font-headings: Montserrat, sans-serif;
-    --font-body: Roboto, sans-serif;
+    --font-headings: Roboto, Arial, sans-serif;
+    --font-body: Roboto, Arial, sans-serif;
 }
 
 @layer base {

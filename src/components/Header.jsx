@@ -14,7 +14,7 @@ const Header = () => {
                 </Link>
 
                 {/* Desktop Menu */}
-                <div className="hidden md:flex space-x-8 font-medium">
+                <div className="hidden md:flex space-x-8 font-medium items-center">
                     <NavLink to="/about" className={({ isActive }) => `nav-link ${isActive ? 'text-arena-green' : ''}`}>About</NavLink>
                     <NavLink to="/services" className={({ isActive }) => `nav-link ${isActive ? 'text-arena-green' : ''}`}>Services</NavLink>
                     <NavLink to="/blog" className={({ isActive }) => `nav-link ${isActive ? 'text-arena-green' : ''}`}>Blog</NavLink>

@@ -24,12 +24,12 @@ const Services = () => {
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 {services.map((service, idx) => (
                     <Link key={idx} to={`/services/${service.slug}`}>
-                        <Card className="group h-full">
-                            <div className="w-14 h-14 bg-arena-green rounded-2xl flex items-center justify-center mb-6 group-hover:bg-arena-orange transition-colors duration-300 shadow-lg shadow-arena-green/20 group-hover:shadow-arena-orange/20">
+                        <Card className="group h-full border border-gray-100 hover:border-arena-green transition-all duration-300">
+                            <div className="w-14 h-14 bg-arena-navy rounded-2xl flex items-center justify-center mb-6 group-hover:bg-arena-green transition-colors duration-300 shadow-lg shadow-arena-navy/10 group-hover:shadow-arena-green/20">
                                 <service.icon className="text-white w-7 h-7" />
                             </div>
-                            <Heading level={4} className="mb-3 group-hover:text-arena-orange transition-colors">{service.title}</Heading>
-                            <p className="text-arena-grey/70 leading-relaxed">{service.desc}</p>
+                            <Heading level={4} className="mb-3 text-arena-navy group-hover:text-arena-green-dark transition-colors">{service.title}</Heading>
+                            <p className="text-arena-grey/80 font-medium leading-relaxed">{service.desc}</p>
                         </Card>
                     </Link>
                 ))}

@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ShieldCheck, Award, Users, Star } from 'lucide-react';
 import Button from './ui/Button';
@@ -30,7 +31,7 @@ const Hero = () => {
         <section className="relative min-h-[90vh] flex flex-col items-center justify-center overflow-hidden bg-arena-navy pt-20">
             {/* Background elements upgraded for smoother premium feel */}
             <div className="absolute inset-0 bg-gradient-to-br from-arena-navy via-arena-navy/80 to-transparent z-10 mix-blend-multiply"></div>
-            <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1551958219-acbc608c6377?auto=format&fit=crop&q=80&w=2070')] bg-cover bg-center scale-105 motion-safe:animate-[pulse_10s_ease-in-out_infinite_alternate] opacity-60"></div>
+            <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&q=80&w=2070')] bg-cover bg-center scale-105 motion-safe:animate-[pulse_10s_ease-in-out_infinite_alternate] opacity-60"></div>
             <div className="absolute inset-0 bg-gradient-to-t from-arena-navy via-transparent to-transparent z-10"></div>
 
             <div className="relative z-20 section-container text-center flex flex-col justify-center items-center flex-1 w-full mt-10">
@@ -56,15 +57,19 @@ const Hero = () => {
                         variants={itemVariants}
                         className="text-lg md:text-2xl text-white/80 mb-10 max-w-2xl font-light leading-relaxed"
                     >
-                        Precision-engineered Box Cricket and Pickleball installations trusted by top developers. Built for safety, designed for performance.
+                        Maximize Asset Appreciation with Zero Structural Maintenance. Precision-engineered Box Cricket & Pickleball townships. Child-safe design with industrial compliance to guarantee reduced liability.
                     </motion.p>
 
                     <motion.div
                         variants={itemVariants}
                         className="flex flex-col sm:flex-row gap-5 justify-center w-full sm:w-auto"
                     >
-                        <Button variant="primary" className="!px-10 !py-4 text-base">Get Free Site Quote</Button>
-                        <Button variant="outline" className="!px-10 !py-4 text-base bg-white/5">View Specifications</Button>
+                        <Link to="/contact">
+                            <Button variant="primary" className="!px-10 !py-4 text-base w-full sm:w-auto">Request Site Survey</Button>
+                        </Link>
+                        <Link to="/specifications">
+                            <Button variant="outline" className="!px-10 !py-4 text-base bg-white/5 w-full sm:w-auto">View Specifications</Button>
+                        </Link>
                     </motion.div>
                 </motion.div>
             </div>
@@ -82,8 +87,8 @@ const Hero = () => {
                             <ShieldCheck className="w-6 h-6 text-arena-green" />
                         </div>
                         <div>
-                            <p className="text-white font-bold text-xl">10 Year</p>
-                            <p className="text-white/60 text-sm uppercase tracking-wider font-bold">Structural Warranty</p>
+                            <p className="text-white font-bold text-xl">1-Year Shield</p>
+                            <p className="text-white/60 text-sm uppercase tracking-wider font-bold">Performance Included</p>
                         </div>
                     </div>
                     
@@ -94,8 +99,8 @@ const Hero = () => {
                             <Award className="w-6 h-6 text-arena-orange" />
                         </div>
                         <div>
-                            <p className="text-white font-bold text-xl">ISO Certified</p>
-                            <p className="text-white/60 text-sm uppercase tracking-wider font-bold">Safety Standards</p>
+                            <p className="text-white font-bold text-xl">24-Hour</p>
+                            <p className="text-white/60 text-sm uppercase tracking-wider font-bold">Response Time</p>
                         </div>
                     </div>
 
@@ -106,8 +111,8 @@ const Hero = () => {
                             <Users className="w-6 h-6 text-blue-400" />
                         </div>
                         <div>
-                            <p className="text-white font-bold text-xl">500+</p>
-                            <p className="text-white/60 text-sm uppercase tracking-wider font-bold">Successful Projects</p>
+                            <p className="text-white font-bold text-xl">Proven ROI</p>
+                            <p className="text-white/60 text-sm uppercase tracking-wider font-bold">Property Value</p>
                         </div>
                     </div>
                 </div>

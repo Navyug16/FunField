@@ -83,16 +83,15 @@ const Footer = () => {
             </div>
 
             {/* Bottom Bar Styling inspired by SolidTwin */}
-            <div className="border-t border-white/5 bg-black/20 backdrop-blur-md relative z-10">
-                <div className="max-w-7xl mx-auto px-6 py-8 flex flex-col md:flex-row justify-between items-center gap-6">
-                    <div className="flex flex-wrap justify-center gap-6 text-xs font-semibold text-white/40 uppercase tracking-widest">
-                        <Link to="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link>
-                        <span>|</span>
-                        <Link to="/terms-of-service" className="hover:text-white transition-colors">Terms of Service</Link>
-                        <span>|</span>
-                        <Link to="#" className="hover:text-white transition-colors">Manage Cookies</Link>
-                    </div>
-                    <p className="text-white/20 text-[10px] tracking-[0.2em] font-black uppercase">
+            <div className="border-t border-white/5 bg-arena-navy relative z-10">
+                <div className="max-w-7xl mx-auto px-6 py-8 grid grid-cols-1 md:grid-cols-4 gap-6 items-center border-b border-white/5">
+                    <Link to="/privacy-policy" className="text-white/60 hover:text-arena-green transition-colors text-xs font-semibold uppercase tracking-widest text-center md:text-left">Privacy Policy</Link>
+                    <Link to="/terms-of-service" className="text-white/60 hover:text-arena-green transition-colors text-xs font-semibold uppercase tracking-widest text-center md:text-left">Terms of Service</Link>
+                    <Link to="#" className="text-white/60 hover:text-arena-green transition-colors text-xs font-semibold uppercase tracking-widest text-center md:text-left">Security Settings</Link>
+                    <Link to="#" className="text-white/60 hover:text-arena-green transition-colors text-xs font-semibold uppercase tracking-widest text-center md:text-left">Cookie Preferences</Link>
+                </div>
+                <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+                    <p className="text-white/20 text-[10px] tracking-[0.2em] font-black uppercase w-full text-center">
                         &copy; {new Date().getFullYear()} Funfield. All Rights Reserved.
                     </p>
                 </div>

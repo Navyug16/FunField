@@ -77,10 +77,18 @@ const Contact = () => {
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ duration: 0.6, delay: 0.2 }}
                 >
-                    <div className="mb-8 p-4 bg-arena-green/10 rounded-xl border border-arena-green/20 text-center">
-                        <p className="text-arena-green font-bold uppercase tracking-tighter text-sm">
-                            ⚡ SITE SURVEY SLOTS AVAILABLE FOR NEXT 48 HOURS
-                        </p>
+                    <div className="mb-8 p-6 bg-white/5 rounded-[24px] border border-white/10 flex flex-col gap-4 shadow-xl shadow-black/20">
+                        <div className="flex items-center gap-3">
+                            <div className="p-2 bg-arena-green/20 rounded-xl">
+                                <ShieldCheck className="w-6 h-6 text-arena-green" />
+                            </div>
+                            <h4 className="font-black text-lg uppercase tracking-tight text-white">Engineering Quality Guarantee</h4>
+                        </div>
+                        <ul className="space-y-3 text-sm font-medium text-white/80">
+                            <li className="flex items-center gap-3"><div className="w-2 h-2 rounded-full bg-arena-green shadow-[0_0_8px_rgba(76,175,80,0.8)]"></div> 1-Year Performance Shield included</li>
+                            <li className="flex items-center gap-3"><div className="w-2 h-2 rounded-full bg-arena-green shadow-[0_0_8px_rgba(76,175,80,0.8)]"></div> 24-Hour Response Time</li>
+                            <li className="flex items-center gap-3"><div className="w-2 h-2 rounded-full bg-arena-green shadow-[0_0_8px_rgba(76,175,80,0.8)]"></div> Proven Property Value ROI</li>
+                        </ul>
                     </div>
                     <ContactForm />
                 </motion.div>

@@ -8,6 +8,7 @@ import LatestBlogs from '../components/LatestBlogs';
 import Heading from '../components/ui/Heading';
 import ContactForm from '../components/ContactForm';
 import Testimonials from '../components/Testimonials';
+import BeforeAfterSlider from '../components/BeforeAfterSlider';
 
 const Home = () => {
     return (
@@ -21,6 +22,7 @@ const Home = () => {
             <div className="bg-gradient-to-b from-white to-[#F8F9FA]">
                 <Services />
             </div>
+            <BeforeAfterSlider />
             <div className="bg-gradient-to-b from-[#F8F9FA] to-[#E9ECEF]">
                 <Testimonials />
             </div>
